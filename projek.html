@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>WebGIS USA</title>
+
+  <!-- LEAFLET CSS -->
+  <link rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="projek.css">
+</head>
+
+<body>
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+
+    <!-- PROFILE -->
+    <div class="profile">
+
+      <img src="fotoku.jpeg" alt="Foto Profil">
+
+      <h1>WebGIS USA</h1>
+
+    </div>
+
+    <p class="desc">
+      Visualisasi WMS dan WFS menggunakan Leaflet
+    </p>
+
+    <!-- LAYER CONTROL -->
+    <div class="card">
+
+      <h3>Layer Control</h3>
+
+      <label class="checkbox">
+
+        <input type="checkbox" id="toggleWMS" checked>
+
+        <span>WMS States USA</span>
+
+      </label>
+
+      <label class="checkbox">
+
+        <input type="checkbox" id="toggleWFS" checked>
+
+        <span>WFS States USA</span>
+
+      </label>
+
+    </div>
+
+    <!-- INFO -->
+    <div class="card">
+
+      <h3>Informasi</h3>
+
+      <p>
+        Klik state USA untuk melihat informasi dan zoom otomatis.
+      </p>
+
+      <br>
+
+      <p>
+        Layer WMS dan WFS dapat dinyalakan atau dimatikan melalui panel di samping.
+      </p>
+
+    </div>
+
+    <!-- KETERANGAN -->
+    <div class="card">
+
+      <h3>Keterangan</h3>
+
+      <p>🟦 WMS : Layer gambar state USA</p>
+
+      <p>🟩 WFS : Layer vektor polygon state USA</p>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      Dibuat oleh Amanda Novi Maghfiroh
+    </footer>
+
+  </div>
+
+  <!-- MAP -->
+  <div id="map"></div>
+
+  <!-- LEAFLET JS -->
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- JS -->
+  <script src="projek.js"></script>
+
+</body>
+</html>
